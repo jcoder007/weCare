@@ -1,0 +1,81 @@
+* {
+  font-family: "Montserrat", sans-serif; /* Define a fonte padrão para todo o documento */
+  margin: 0; /* Remove margens padrão */
+  padding: 0; /* Remove espaçamentos padrão */
+  box-sizing: border-box; /* Adiciona o box-sizing para facilitar o controle de espaçamento */
+}
+
+.cabeça {
+  margin: 44px 0px 144px 76px;
+}
+
+.link-header {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 29px;
+  color: #989d9c;
+  cursor: pointer;
+  margin-right: 23px;
+}
+
+.btn-header {
+  background: #665ae1;
+  border-radius: 20.5px;
+  width: 100px;
+  height: 41px;
+  border: none;
+  font-weight: 600;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.logo-image {
+  width: 568px; /* Define a largura da imagem do logo */
+  height: 500px; /* Define a altura da imagem do logo */
+  margin-left: 125px; /* Adiciona margem esquerda */
+  display: inline-block; /* Define o display como inline-block */
+}
+
+section {
+  display: inline-block; /* Define o display como inline-block para alinhar com a imagem */
+  margin-left: 86px;
+}
+
+h1 {
+  font-weight: 900;
+  font-size: 100px;
+  line-height: 122px;
+  color: #515151;
+}
+
+h2 {
+  font-weight: 500;
+  font-size: 58px;
+  line-height: 71px;
+  color: #515151;
+}
+
+p {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 29px;
+  color: #848484;
+  width: 515px;
+  margin-top: 32px;
+  margin-bottom: 65px;
+  justify-content: center;
+}
+
+.btn-saiba-mais {
+  background: #adff00;
+  border-radius: 30px;
+  width: 239px;
+  height: 64px;
+  border: none;
+  cursor: pointer; /* Adiciona o cursor pointer para indicar que é clicável */
+  font-weight: 700;
+  font-size: 28px;
+  color: #000000;
+  filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+  line-height: 34px;
+}
